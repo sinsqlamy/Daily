@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #image {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <img id="loader" src="acashi.gif" alt="">
+    <img id="image" src="bg.jpg" alt="" onload="myFunc()">
+
+    <script>
+        function myFunc() {
+            document.getElementById('loader').style.display = 'none';
+            document.getElementById('image').style.display = 'inline-block';
+        }
+    </script>
+</body>
+
+</html>
